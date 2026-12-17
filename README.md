@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [javadmv](https://github.com/javadmv) project's [panic-log-analyzer](https://github.com/javadmv/panic-log-analyzer). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original GPL-3.0 license is kept unchanged.
+
 # Panic Log Analyzer
 
 **Panic Log Analyzer** is a desktop application built using PyQt5 that helps smartphone technicians and repair professionals analyze iPhone panic logs. It identifies known issues based on specific i2c and panic patterns and provides potential hardware-related solutions.
